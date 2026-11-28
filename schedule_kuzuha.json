@@ -4,20 +4,8 @@
     "title": "Kuzuha Channel",
     "url": "https://www.youtube.com/@kuzuha"
   },
-  "updatedAt": "2026-11-28T07:49:26.082302+00:00",
+  "updatedAt": "2026-11-28T17:32:46.768863+00:00",
   "streams": [
-    {
-      "videoId": "1EsQFYHi76Q",
-      "title": "【】ずうっといっしょ！ / 歌ってみた 葛葉【】",
-      "description": "▼ 原曲 \n　ずうっといっしょ！\n　作詞・作曲：キタニタツヤ様\n　https://youtu.be/pdkXf2Ztunk?si=7yNSJdTak407BxP7\n\n▼ MIX / しるばーな様\n　@ silvana4687 \n▼ Illust / AKKE様\n　@ akke299\n▼ Movie / Cymo様\n　@ Re_lightnovel\n\n▼俺/葛葉様\n　@ Vamp_Kuzu\n\n\n\n※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors",
-      "thumbnail": "https://i.ytimg.com/vi/1EsQFYHi76Q/hqdefault.jpg",
-      "scheduledAt": "2026-11-28T12:15:00Z",
-      "actualStartTime": null,
-      "actualEndTime": null,
-      "durationSeconds": null,
-      "game": null,
-      "url": "https://www.youtube.com/watch?v=1EsQFYHi76Q"
-    },
     {
       "videoId": "QmLp-GbmNpU",
       "title": "【茶リー】チャリフ【布土】",
@@ -32,6 +20,18 @@
     }
   ],
   "pastStreams": [
+    {
+      "videoId": "1EsQFYHi76Q",
+      "title": "【】ずうっといっしょ！ / 歌ってみた 葛葉【】",
+      "description": "▼ 原曲 \n　ずうっといっしょ！\n　作詞・作曲：キタニタツヤ様\n　https://youtu.be/pdkXf2Ztunk?si=7yNSJdTak407BxP7\n　Inst (piapro) : https://piapro.jp/t/9Yyr\n\n▼ MIX / しるばーな様\n　@ silvana4687 \n▼ Illust / AKKE様\n　@ akke299\n▼ Movie / Cymo様\n　@ Re_lightnovel\n\n▼俺/葛葉様\n　@ Vamp_Kuzu\n\n\n\n※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors",
+      "thumbnail": "https://i.ytimg.com/vi/1EsQFYHi76Q/hqdefault.jpg",
+      "scheduledAt": "2026-11-28T12:15:09Z",
+      "actualStartTime": "2026-11-28T12:15:09Z",
+      "actualEndTime": "2026-11-28T12:20:08Z",
+      "durationSeconds": 299,
+      "game": null,
+      "url": "https://www.youtube.com/watch?v=1EsQFYHi76Q"
+    },
     {
       "videoId": "aRQac4HHMXA",
       "title": "【にじさんじDAYZ:ONE LIFE】一番でかい大豆を求め【感染者視点】",
@@ -3865,8 +3865,8 @@
     "2026-11": [
       {
         "game": "未分類",
-        "seconds": 238136,
-        "hours": 66.15
+        "seconds": 238435,
+        "hours": 66.23
       },
       {
         "game": "League of Legends",
