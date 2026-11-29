@@ -4,7 +4,7 @@
     "title": "Kanae Channel",
     "url": "https://www.youtube.com/@kanae"
   },
-  "updatedAt": "2026-11-29T07:27:39.733404+00:00",
+  "updatedAt": "2026-11-29T17:51:22.733965+00:00",
   "streams": [
     {
       "videoId": "9WY3dRIZ76w",
@@ -20,6 +20,18 @@
     }
   ],
   "pastStreams": [
+    {
+      "videoId": "Wc7xWDI_AoQ",
+      "title": "#1 ついにきた～！！！！楽しみにしていたGTA6 ※ネタバレ注意 | Grand Theft Auto VI【にじさんじ/叶】",
+      "description": "＿＿＿＿＿＿＿＿＿＿＿＿\n◆ 注意事項\n￣￣￣￣￣￣￣￣￣￣￣￣\n※不適切な表現・公序良俗に反する言葉の使用、伝書鳩行為は禁止します\n\n※ 未成年者の視聴者の方は、下記リンク先の注意事項も合わせてご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors\n\n￣￣￣￣￣￣￣￣￣￣￣￣\n #叶 #にじさんじ #VTuber",
+      "thumbnail": "https://i.ytimg.com/vi/Wc7xWDI_AoQ/hqdefault.jpg",
+      "scheduledAt": "2026-11-29T13:20:57Z",
+      "actualStartTime": "2026-11-29T13:20:57Z",
+      "actualEndTime": "2026-11-29T15:08:49Z",
+      "durationSeconds": 6472,
+      "game": "Grand Theft Auto V",
+      "url": "https://www.youtube.com/watch?v=Wc7xWDI_AoQ"
+    },
     {
       "videoId": "h7P8OcuYcJU",
       "title": "みんなでEXゲーマーズ表を作ろう！  | みんなでティア表!【にじさんじ/叶】",
@@ -4179,6 +4191,11 @@
         "game": "未分類",
         "seconds": 217695,
         "hours": 60.47
+      },
+      {
+        "game": "Grand Theft Auto V",
+        "seconds": 6472,
+        "hours": 1.8
       }
     ],
     "2026-10": [
