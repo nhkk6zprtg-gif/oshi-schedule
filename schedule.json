@@ -4,7 +4,7 @@
     "title": "Kanae Channel",
     "url": "https://www.youtube.com/@kanae"
   },
-  "updatedAt": "2026-11-30T08:36:44.162547+00:00",
+  "updatedAt": "2026-11-30T22:35:45.230548+00:00",
   "streams": [
     {
       "videoId": "9WY3dRIZ76w",
@@ -21,8 +21,20 @@
   ],
   "pastStreams": [
     {
+      "videoId": "CjNdv0mZWHo",
+      "title": "＃2 まだルシアには会えていない ※ネタバレ注意 | Grand Theft Auto VI【にじさんじ/叶】",
+      "description": "＿＿＿＿＿＿＿＿＿＿＿＿\n◆ 注意事項\n￣￣￣￣￣￣￣￣￣￣￣￣\n※不適切な表現・公序良俗に反する言葉の使用、伝書鳩行為は禁止します\n\n※ 未成年者の視聴者の方は、下記リンク先の注意事項も合わせてご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors\n\n￣￣￣￣￣￣￣￣￣￣￣￣\n #叶 #にじさんじ #VTuber",
+      "thumbnail": "https://i.ytimg.com/vi/CjNdv0mZWHo/hqdefault.jpg",
+      "scheduledAt": "2026-11-30T14:57:08Z",
+      "actualStartTime": "2026-11-30T14:57:08Z",
+      "actualEndTime": "2026-11-30T16:08:29Z",
+      "durationSeconds": 4281,
+      "game": "Grand Theft Auto V",
+      "url": "https://www.youtube.com/watch?v=CjNdv0mZWHo"
+    },
+    {
       "videoId": "Wc7xWDI_AoQ",
-      "title": "#1 ついにきた～！！！！楽しみにしていたGTA6 ※ネタバレ注意 | Grand Theft Auto VI【にじさんじ/叶】",
+      "title": "＃1 ついにきた～！！！！楽しみにしていたGTA6 ※ネタバレ注意 | Grand Theft Auto VI【にじさんじ/叶】",
       "description": "＿＿＿＿＿＿＿＿＿＿＿＿\n◆ 注意事項\n￣￣￣￣￣￣￣￣￣￣￣￣\n※不適切な表現・公序良俗に反する言葉の使用、伝書鳩行為は禁止します\n\n※ 未成年者の視聴者の方は、下記リンク先の注意事項も合わせてご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors\n\n￣￣￣￣￣￣￣￣￣￣￣￣\n #叶 #にじさんじ #VTuber",
       "thumbnail": "https://i.ytimg.com/vi/Wc7xWDI_AoQ/hqdefault.jpg",
       "scheduledAt": "2026-11-29T13:20:57Z",
@@ -4194,8 +4206,8 @@
       },
       {
         "game": "Grand Theft Auto V",
-        "seconds": 6472,
-        "hours": 1.8
+        "seconds": 10753,
+        "hours": 2.99
       }
     ],
     "2026-10": [
