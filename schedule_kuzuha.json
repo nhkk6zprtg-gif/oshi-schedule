@@ -4,7 +4,7 @@
     "title": "Kuzuha Channel",
     "url": "https://www.youtube.com/@kuzuha"
   },
-  "updatedAt": "2026-12-04T09:41:07.902168+00:00",
+  "updatedAt": "2026-12-04T20:50:49.627295+00:00",
   "streams": [
     {
       "videoId": "QmLp-GbmNpU",
@@ -21,14 +21,26 @@
   ],
   "pastStreams": [
     {
+      "videoId": "S9ZN790tErw",
+      "title": "【にじクアドラ】カジュアルな配信者 2【椎名、アルス、男虎3、天宮3 コーチ：惑星りきゃっぷ】",
+      "description": "￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n配信に関するツイートは「#くずなま」へ\n【お願い】\n　・ほかのチャンネルでは内輪ネタは控えてください\n　・人を不快にさせるような発言はご遠慮下さい\n　・話題が出ていないときに他の配信で名前を出さないでください\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n〇X（Twitter）\nhttps://twitter.com/Vamp_Kuzu\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n〇 にじさんじ公式X（Twitter）\nhttps://twitter.com/Nijisanji_app\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n【ファンレター等の送り先】\n〒107-0052\n東京都港区赤坂9-7-2 \nミッドタウン・イースト11F\nhttps://www.nijisanji.jp/contact\n\n※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors",
+      "thumbnail": "https://i.ytimg.com/vi/S9ZN790tErw/hqdefault.jpg",
+      "scheduledAt": "2026-12-04T13:11:30Z",
+      "actualStartTime": "2026-12-04T13:11:30Z",
+      "actualEndTime": "2026-12-04T17:32:58Z",
+      "durationSeconds": 15688,
+      "game": null,
+      "url": "https://www.youtube.com/watch?v=S9ZN790tErw"
+    },
+    {
       "videoId": "VbrVMFhbSyw",
       "title": "【にじクアドラ】カジュアルな配信者【椎名、アルス、男虎3、天宮3 コーチ：惑星りきゃっぷ】",
       "description": "￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n配信に関するツイートは「#くずなま」へ\n【お願い】\n　・ほかのチャンネルでは内輪ネタは控えてください\n　・人を不快にさせるような発言はご遠慮下さい\n　・話題が出ていないときに他の配信で名前を出さないでください\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n〇X（Twitter）\nhttps://twitter.com/Vamp_Kuzu\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n〇 にじさんじ公式X（Twitter）\nhttps://twitter.com/Nijisanji_app\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n【ファンレター等の送り先】\n〒107-0052\n東京都港区赤坂9-7-2 \nミッドタウン・イースト11F\nhttps://www.nijisanji.jp/contact\n\n※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors",
-      "thumbnail": "https://i.ytimg.com/vi/VbrVMFhbSyw/hqdefault.jpg?v=6b1282c6",
+      "thumbnail": "https://i.ytimg.com/vi/VbrVMFhbSyw/hqdefault.jpg",
       "scheduledAt": "2026-12-04T09:13:39Z",
       "actualStartTime": "2026-12-04T09:13:39Z",
-      "actualEndTime": null,
-      "durationSeconds": null,
+      "actualEndTime": "2026-12-04T12:01:16Z",
+      "durationSeconds": 10057,
       "game": null,
       "url": "https://www.youtube.com/watch?v=VbrVMFhbSyw"
     },
@@ -3874,6 +3886,13 @@
     }
   ],
   "monthlyGameHours": {
+    "2026-12": [
+      {
+        "game": "未分類",
+        "seconds": 25745,
+        "hours": 7.15
+      }
+    ],
     "2026-11": [
       {
         "game": "未分類",
