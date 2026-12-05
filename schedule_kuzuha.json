@@ -4,7 +4,7 @@
     "title": "Kuzuha Channel",
     "url": "https://www.youtube.com/@kuzuha"
   },
-  "updatedAt": "2026-12-05T02:54:30.478447+00:00",
+  "updatedAt": "2026-12-05T11:57:57.231448+00:00",
   "streams": [
     {
       "videoId": "QmLp-GbmNpU",
@@ -20,6 +20,30 @@
     }
   ],
   "pastStreams": [
+    {
+      "videoId": "kIIUq-nBnDI",
+      "title": "【にじクアドラ 本番】偉大なる星々 決勝戦 【椎名、アルス、男虎3、天宮3 コーチ：惑星りきゃっぷ】",
+      "description": "￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n配信に関するツイートは「#くずなま」へ\n【お願い】\n　・ほかのチャンネルでは内輪ネタは控えてください\n　・人を不快にさせるような発言はご遠慮下さい\n　・話題が出ていないときに他の配信で名前を出さないでください\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n〇X（Twitter）\nhttps://twitter.com/Vamp_Kuzu\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n〇 にじさんじ公式X（Twitter）\nhttps://twitter.com/Nijisanji_app\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n【ファンレター等の送り先】\n〒107-0052\n東京都港区赤坂9-7-2 \nミッドタウン・イースト11F\nhttps://www.nijisanji.jp/contact\n\n※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors",
+      "thumbnail": "https://i.ytimg.com/vi/kIIUq-nBnDI/hqdefault.jpg?v=6b13de70",
+      "scheduledAt": "2026-12-05T09:51:41Z",
+      "actualStartTime": "2026-12-05T09:51:41Z",
+      "actualEndTime": null,
+      "durationSeconds": null,
+      "game": null,
+      "url": "https://www.youtube.com/watch?v=kIIUq-nBnDI"
+    },
+    {
+      "videoId": "5563pK7402M",
+      "title": "【にじクアドラ 本番】偉大なる星々【椎名、アルス、男虎3、天宮3 コーチ：惑星りきゃっぷ】",
+      "description": "￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n配信に関するツイートは「#くずなま」へ\n【お願い】\n　・ほかのチャンネルでは内輪ネタは控えてください\n　・人を不快にさせるような発言はご遠慮下さい\n　・話題が出ていないときに他の配信で名前を出さないでください\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n〇X（Twitter）\nhttps://twitter.com/Vamp_Kuzu\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n〇 にじさんじ公式X（Twitter）\nhttps://twitter.com/Nijisanji_app\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n【ファンレター等の送り先】\n〒107-0052\n東京都港区赤坂9-7-2 \nミッドタウン・イースト11F\nhttps://www.nijisanji.jp/contact\n\n※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors",
+      "thumbnail": "https://i.ytimg.com/vi/5563pK7402M/hqdefault.jpg",
+      "scheduledAt": "2026-12-05T05:24:33Z",
+      "actualStartTime": "2026-12-05T05:24:33Z",
+      "actualEndTime": "2026-12-05T09:45:57Z",
+      "durationSeconds": 15684,
+      "game": null,
+      "url": "https://www.youtube.com/watch?v=5563pK7402M"
+    },
     {
       "videoId": "S9ZN790tErw",
       "title": "【にじクアドラ】カジュアルな配信者 2【椎名、アルス、男虎3、天宮3 コーチ：惑星りきゃっぷ】",
@@ -3889,8 +3913,8 @@
     "2026-12": [
       {
         "game": "未分類",
-        "seconds": 25745,
-        "hours": 7.15
+        "seconds": 41429,
+        "hours": 11.51
       }
     ],
     "2026-11": [
