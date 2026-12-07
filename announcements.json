@@ -1,6 +1,46 @@
 {
   "announcements": [
     {
+      "type": "goods",
+      "title": "ウィンターデート2026ボイス～White Journey～ - Bグループ",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw359aa15f/digital/dig-00103_B_0.png",
+      "url": "https://shop.nijisanji.jp/dig-00103_B.html",
+      "date": "",
+      "salesPeriod": "",
+      "salesType": "",
+      "deliveryDate": ""
+    },
+    {
+      "type": "goods",
+      "title": "ちょっかいボイス - Bグループ",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw21e53572/digital/dig-00104_B_0.png",
+      "url": "https://shop.nijisanji.jp/dig-00104_B.html",
+      "date": "",
+      "salesPeriod": "",
+      "salesType": "",
+      "deliveryDate": ""
+    },
+    {
+      "type": "goods",
+      "title": "【再販】ウィンターデート2025ボイス～Starlit Snowfall Voice～ - Bグループ",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw91895953/digital/dig-00080_B_0.png",
+      "url": "https://shop.nijisanji.jp/dig-00080_B.html",
+      "date": "2026年12月7日(月)19:00",
+      "salesPeriod": "2026年12月7日(月)19:00 ～ 2026年12月14日(月)23:59",
+      "salesType": "通常販売",
+      "deliveryDate": ""
+    },
+    {
+      "type": "goods",
+      "title": "【常設】ウィンターデート2024ボイス～Snowy Tales～ - Bグループ",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwf1446730/digital/dig-00055_B_0.png",
+      "url": "https://shop.nijisanji.jp/dig-00055_B.html",
+      "date": "",
+      "salesPeriod": "",
+      "salesType": "",
+      "deliveryDate": ""
+    },
+    {
       "type": "公式ストア新着",
       "title": "【オリジナルグッズ】七次元生徒会！夏服ver. Side-A アクリルスタンド",
       "date": "確認日：2026-11-27",
