@@ -4,7 +4,7 @@
     "title": "Kuzuha Channel",
     "url": "https://www.youtube.com/@kuzuha"
   },
-  "updatedAt": "2026-12-09T05:46:13.574540+00:00",
+  "updatedAt": "2026-12-09T20:59:47.177047+00:00",
   "streams": [
     {
       "videoId": "QmLp-GbmNpU",
@@ -20,6 +20,30 @@
     }
   ],
   "pastStreams": [
+    {
+      "videoId": "jncsiNgCFJE",
+      "title": "【Valorant】にじクアドラスクリム Day1【ぽんぴ、くりえいた3、小柳ロウ3、赤城3 コーチ：ツルギ】",
+      "description": "BGM：猫きまぐれBGM工房\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n配信に関するツイートは「#くずなま」へ\n【お願い】\n　・ほかのチャンネルでは内輪ネタは控えてください\n　・人を不快にさせるような発言はご遠慮下さい\n　・話題が出ていないときに他の配信で名前を出さないでください\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n〇X（Twitter）\nhttps://twitter.com/Vamp_Kuzu\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n〇 にじさんじ公式X（Twitter）\nhttps://twitter.com/Nijisanji_app\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n【ファンレター等の送り先】\n〒107-0052\n東京都港区赤坂9-7-2 \nミッドタウン・イースト11F\nhttps://www.nijisanji.jp/contact\n\n※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors",
+      "thumbnail": "https://i.ytimg.com/vi/jncsiNgCFJE/hqdefault.jpg",
+      "scheduledAt": "2026-12-09T12:35:31Z",
+      "actualStartTime": "2026-12-09T12:35:31Z",
+      "actualEndTime": "2026-12-09T16:29:54Z",
+      "durationSeconds": 14063,
+      "game": "VALORANT",
+      "url": "https://www.youtube.com/watch?v=jncsiNgCFJE"
+    },
+    {
+      "videoId": "UYy5rIAcRZw",
+      "title": "【APEX】LTK APEXカスタム【破損】",
+      "description": "BGM：猫きまぐれBGM工房\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n配信に関するツイートは「#くずなま」へ\n【お願い】\n　・ほかのチャンネルでは内輪ネタは控えてください\n　・人を不快にさせるような発言はご遠慮下さい\n　・話題が出ていないときに他の配信で名前を出さないでください\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n〇X（Twitter）\nhttps://twitter.com/Vamp_Kuzu\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n〇 にじさんじ公式X（Twitter）\nhttps://twitter.com/Nijisanji_app\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n【ファンレター等の送り先】\n〒107-0052\n東京都港区赤坂9-7-2 \nミッドタウン・イースト11F\nhttps://www.nijisanji.jp/contact\n\n※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors",
+      "thumbnail": "https://i.ytimg.com/vi/UYy5rIAcRZw/hqdefault.jpg",
+      "scheduledAt": "2026-12-09T09:38:08Z",
+      "actualStartTime": "2026-12-09T09:38:08Z",
+      "actualEndTime": "2026-12-09T12:24:13Z",
+      "durationSeconds": 9965,
+      "game": "Apex Legends",
+      "url": "https://www.youtube.com/watch?v=UYy5rIAcRZw"
+    },
     {
       "videoId": "7NDoItoiLkI",
       "title": "【雑】壊れた円卓【Zatsu】",
@@ -3939,6 +3963,16 @@
         "game": "未分類",
         "seconds": 83353,
         "hours": 23.15
+      },
+      {
+        "game": "VALORANT",
+        "seconds": 14063,
+        "hours": 3.91
+      },
+      {
+        "game": "Apex Legends",
+        "seconds": 9965,
+        "hours": 2.77
       }
     ],
     "2026-11": [
