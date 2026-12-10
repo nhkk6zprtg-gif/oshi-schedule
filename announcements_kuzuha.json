@@ -2,6 +2,126 @@
   "announcements": [
     {
       "type": "goods",
+      "title": "【ChroNoiR 2nd Live】ペンライト",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw64ec7b61/physical/SSZS000087135_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-87135.html",
+      "date": "2026/12/11(金) 19:00",
+      "salesPeriod": "2026/12/11(金) 19:00 ～ 2026/12/31(木) 23:59",
+      "salesType": "通常販売",
+      "deliveryDate": "2027年4月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【ChroNoiR 2nd Live】サイドリボンTシャツ",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw6c685988/physical/SSZS000087136_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-87136.html",
+      "date": "2026/12/11(金) 19:00",
+      "salesPeriod": "2026/12/11(金) 19:00 ～ 2026/12/31(木) 23:59",
+      "salesType": "通常販売",
+      "deliveryDate": "2027年4月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【ChroNoiR 2nd Live】ジップアップフーディー",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw6106de48/physical/SSZS000087137_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-87137.html",
+      "date": "2026/12/11(金) 19:00",
+      "salesPeriod": "2026/12/11(金) 19:00 ～ 2026/12/31(木) 23:59",
+      "salesType": "通常販売",
+      "deliveryDate": "2027年4月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【ChroNoiR 2nd Live】ビッグフォトタオル",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw7a175c39/physical/SSZS000087138_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-87138.html",
+      "date": "2026/12/11(金) 19:00",
+      "salesPeriod": "2026/12/11(金) 19:00 ～ 2026/12/31(木) 23:59",
+      "salesType": "通常販売",
+      "deliveryDate": "2027年4月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【ChroNoiR 2nd Live】キルティングトートバッグ",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwef50c009/physical/SSZS000087140_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-87140.html",
+      "date": "2026/12/11(金) 19:00",
+      "salesPeriod": "2026/12/11(金) 19:00 ～ 2026/12/31(木) 23:59",
+      "salesType": "通常販売",
+      "deliveryDate": "2027年4月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【ChroNoiR 2nd Live】BIGうちわ",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw9b472721/physical/SSZS000087141_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-87141.html",
+      "date": "2026/12/11(金) 19:00",
+      "salesPeriod": "2026/12/11(金) 19:00 ～ 2026/12/31(木) 23:59",
+      "salesType": "通常販売",
+      "deliveryDate": "2027年4月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【ChroNoiR 2nd Live】ペンライトデコバンド",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw5afe12c4/physical/SSZS000087143_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-87143.html",
+      "date": "2026/12/11(金) 19:00",
+      "salesPeriod": "2026/12/11(金) 19:00 ～ 2026/12/31(木) 23:59",
+      "salesType": "通常販売",
+      "deliveryDate": "2027年4月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【ChroNoiR 2nd Live】うちわキャッチショルダー",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwc75c4ce8/physical/SSZS000087145_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-87145.html",
+      "date": "2026/12/11(金) 19:00",
+      "salesPeriod": "2026/12/11(金) 19:00 ～ 2026/12/31(木) 23:59",
+      "salesType": "通常販売",
+      "deliveryDate": "2027年4月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【ChroNoiR 2nd Live】アクリルスタンド",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwf6aeb98a/physical/SSZS000087147_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-87147.html",
+      "date": "2026/12/11(金) 19:00",
+      "salesPeriod": "2026/12/11(金) 19:00 ～ 2026/12/31(木) 23:59",
+      "salesType": "通常販売",
+      "deliveryDate": "2027年4月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【ChroNoiR 2nd Live】ランダムフォト風カード",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwb5c439c9/physical/SSZS000087149.png",
+      "url": "https://shop.nijisanji.jp/SSZS-87149.html",
+      "date": "2026/12/11(金) 19:00",
+      "salesPeriod": "2026/12/11(金) 19:00 ～ 2026/12/31(木) 23:59",
+      "salesType": "通常販売",
+      "deliveryDate": "2027年4月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【ChroNoiR 2nd Live】ランダム缶バッジ",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwdee53c30/physical/SSZS000087150.png",
+      "url": "https://shop.nijisanji.jp/SSZS-87150.html",
+      "date": "2026/12/11(金) 19:00",
+      "salesPeriod": "2026/12/11(金) 19:00 ～ 2026/12/31(木) 23:59",
+      "salesType": "通常販売",
+      "deliveryDate": "2027年4月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【ChroNoiR 2nd Live】封筒入りステッカーセット",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw66967c49/physical/SSZS000087151_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-87151.html",
+      "date": "2026/12/11(金) 19:00",
+      "salesPeriod": "2026/12/11(金) 19:00 ～ 2026/12/31(木) 23:59",
+      "salesType": "通常販売",
+      "deliveryDate": "2027年4月中旬以降"
+    },
+    {
+      "type": "goods",
       "title": "【常設】ウィンターデート2024ボイス～Snowy Tales～ - キービジュアルセット",
       "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw08b167cc/digital/dig-00055_KV_0.png",
       "url": "https://shop.nijisanji.jp/dig-00055_KV.html",
