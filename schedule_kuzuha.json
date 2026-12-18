@@ -4,7 +4,7 @@
     "title": "Kuzuha Channel",
     "url": "https://www.youtube.com/@kuzuha"
   },
-  "updatedAt": "2026-12-18T17:43:15.451198+00:00",
+  "updatedAt": "2026-12-18T21:59:03.976043+00:00",
   "streams": [
     {
       "videoId": "QmLp-GbmNpU",
@@ -24,11 +24,11 @@
       "videoId": "W0C1FuTVgGs",
       "title": "【VCR STORY】びくドン界隈【GTA】#4",
       "description": "￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n配信に関するツイートは「#くずなま」へ\n【お願い】\n　・ほかのチャンネルでは内輪ネタは控えてください\n　・人を不快にさせるような発言はご遠慮下さい\n　・話題が出ていないときに他の配信で名前を出さないでください\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n〇X（Twitter）\nhttps://twitter.com/Vamp_Kuzu\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n〇 にじさんじ公式X（Twitter）\nhttps://twitter.com/Nijisanji_app\n\n￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣￣\n【ファンレター等の送り先】\n〒107-0052\n東京都港区赤坂9-7-2 \nミッドタウン・イースト11F\nhttps://www.nijisanji.jp/contact\n\n※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors",
-      "thumbnail": "https://i.ytimg.com/vi/W0C1FuTVgGs/hqdefault.jpg?v=6b251676",
+      "thumbnail": "https://i.ytimg.com/vi/W0C1FuTVgGs/hqdefault.jpg",
       "scheduledAt": "2026-12-18T11:19:55Z",
       "actualStartTime": "2026-12-18T11:19:55Z",
-      "actualEndTime": null,
-      "durationSeconds": null,
+      "actualEndTime": "2026-12-18T18:12:59Z",
+      "durationSeconds": 24784,
       "game": "Grand Theft Auto V",
       "url": "https://www.youtube.com/watch?v=W0C1FuTVgGs"
     },
@@ -4079,8 +4079,8 @@
       },
       {
         "game": "Grand Theft Auto V",
-        "seconds": 31877,
-        "hours": 8.85
+        "seconds": 56661,
+        "hours": 15.74
       },
       {
         "game": "Apex Legends",
