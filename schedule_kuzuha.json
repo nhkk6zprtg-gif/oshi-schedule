@@ -4,7 +4,7 @@
     "title": "Kuzuha Channel",
     "url": "https://www.youtube.com/@kuzuha"
   },
-  "updatedAt": "2026-12-24T10:23:37.245984+00:00",
+  "updatedAt": "2026-12-24T18:44:18.945683+00:00",
   "streams": [
     {
       "videoId": "QmLp-GbmNpU",
@@ -27,8 +27,8 @@
       "thumbnail": "https://i.ytimg.com/vi/xgjd-ovKr0U/hqdefault.jpg?v=6b2ce773",
       "scheduledAt": "2026-12-24T09:38:33Z",
       "actualStartTime": "2026-12-24T09:38:33Z",
-      "actualEndTime": null,
-      "durationSeconds": null,
+      "actualEndTime": "2026-12-24T18:13:00Z",
+      "durationSeconds": 30867,
       "game": "Grand Theft Auto V",
       "url": "https://www.youtube.com/watch?v=xgjd-ovKr0U"
     },
@@ -4128,14 +4128,14 @@
   "monthlyGameHours": {
     "2026-12": [
       {
+        "game": "Grand Theft Auto V",
+        "seconds": 176285,
+        "hours": 48.97
+      },
+      {
         "game": "未分類",
         "seconds": 148373,
         "hours": 41.21
-      },
-      {
-        "game": "Grand Theft Auto V",
-        "seconds": 145418,
-        "hours": 40.39
       },
       {
         "game": "VALORANT",
