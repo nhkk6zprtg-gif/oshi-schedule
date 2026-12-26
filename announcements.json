@@ -2,16 +2,6 @@
   "announcements": [
     {
       "type": "公式ストア新着",
-      "title": "【再販】甘えんぼボイス - Bグループ",
-      "date": "2026年12月18日(金)11:00",
-      "salesPeriod": "2026年12月18日(金)11:00 ～ 2026年12月25日(金)23:59",
-      "url": "https://shop.nijisanji.jp/dig-00079_B.html",
-      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw64cacea6/digital/dig-00079_B_0.png",
-      "salesType": "通常販売",
-      "deliveryDate": ""
-    },
-    {
-      "type": "公式ストア新着",
       "title": "【ChroNoiR 2nd Live】ペンライト",
       "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw64ec7b61/physical/SSZS000087135_01.png",
       "url": "https://shop.nijisanji.jp/SSZS-87135.html",
@@ -122,13 +112,23 @@
     },
     {
       "type": "公式ストア新着",
-      "title": "【ChroNoiR 2nd Live】封筒入りステッカーセット ¥1,800 税込",
+      "title": "【ChroNoiR 2nd Live】封筒入りステッカーセット",
       "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw66967c49/physical/SSZS000087151_01.png",
       "url": "https://shop.nijisanji.jp/SSZS-87151.html",
-      "date": "確認日：2026-12-18",
-      "salesPeriod": "",
+      "date": "2026/12/11(金) 19:00",
+      "salesPeriod": "2026/12/11(金) 19:00 ～ 2026/12/31(木) 23:59",
       "salesType": "通常販売",
       "deliveryDate": "2027年4月中旬以降"
+    },
+    {
+      "type": "公式ストア新着",
+      "title": "【再販】甘えんぼボイス - Bグループ",
+      "date": "2026年12月18日(金)11:00",
+      "salesPeriod": "2026年12月18日(金)11:00 ～ 2026年12月25日(金)23:59",
+      "url": "https://shop.nijisanji.jp/dig-00079_B.html",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw64cacea6/digital/dig-00079_B_0.png",
+      "salesType": "通常販売",
+      "deliveryDate": ""
     },
     {
       "type": "公式ストア新着",
