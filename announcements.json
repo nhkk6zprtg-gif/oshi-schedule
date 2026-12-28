@@ -1,6 +1,26 @@
 {
   "announcements": [
     {
+      "type": "goods",
+      "title": "【Card Supply MODE+】Clutch Mode Type：Kanae",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwfa645e90/physical/SSZS000081184_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-81184.html",
+      "date": "",
+      "salesPeriod": "",
+      "salesType": "",
+      "deliveryDate": "2027年1月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【1月下旬お届け】【Card Supply MODE+】Clutch Mode Type：Kanae",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwfa645e90/physical/SSZS000081184_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-81184n.html",
+      "date": "",
+      "salesPeriod": "",
+      "salesType": "",
+      "deliveryDate": "2027年1月下旬以降"
+    },
+    {
       "type": "公式ストア新着",
       "title": "【ChroNoiR 2nd Live】ペンライト",
       "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw64ec7b61/physical/SSZS000087135_01.png",

@@ -2,6 +2,26 @@
   "announcements": [
     {
       "type": "goods",
+      "title": "【Card Supply MODE+】Battle Mode Type：Kuzuha",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw4a9e2274/physical/SSZS000081180_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-81180.html",
+      "date": "",
+      "salesPeriod": "",
+      "salesType": "",
+      "deliveryDate": "2027年1月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【1月下旬お届け】【Card Supply MODE+】Battle Mode Type：Kuzuha",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw4a9e2274/physical/SSZS000081180_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-81180n.html",
+      "date": "",
+      "salesPeriod": "",
+      "salesType": "",
+      "deliveryDate": "2027年1月下旬以降"
+    },
+    {
+      "type": "goods",
       "title": "【ChroNoiR 2nd Live】ペンライト",
       "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw64ec7b61/physical/SSZS000087135_01.png",
       "url": "https://shop.nijisanji.jp/SSZS-87135.html",
