@@ -4,7 +4,7 @@
     "title": "Kanae Channel",
     "url": "https://www.youtube.com/@kanae"
   },
-  "updatedAt": "2026-12-28T11:29:49.706122+00:00",
+  "updatedAt": "2026-12-28T22:28:33.537242+00:00",
   "streams": [
     {
       "videoId": "9WY3dRIZ76w",
@@ -20,6 +20,18 @@
     }
   ],
   "pastStreams": [
+    {
+      "videoId": "p9GndhEvFCw",
+      "title": "＃14 今はただ、頑張ろう | #VCRSTORY【にじさんじ/叶】",
+      "description": "＿＿＿＿＿＿＿＿＿＿＿＿\n◆ 各種リンク\n￣￣￣￣￣￣￣￣￣￣￣￣\n〈 X / 旧Twitter 〉https://twitter.com/Kanae_2434\n〈 Twitch 〉https://www.twitch.tv/kanae_2434\n〈 TikTok 〉https://www.tiktok.com/@kanae_2434_official\n〈 Instagram 〉https://www.instagram.com/kanae_2434_official/\n〈 叶 Official Site 〉https://kanaechannel.com/\n〈 叶 Lantis web site 〉https://www.lantis.jp/artist/kanae/\n\n＿＿＿＿＿＿＿＿＿＿＿＿\n◆ 注意事項\n￣￣￣￣￣￣￣￣￣￣￣￣\n※不適切な表現・公序良俗に反する言葉の使用、伝書鳩行為は禁止します\n\n※ 未成年者の視聴者の方は、下記リンク先の注意事項も合わせてご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors\n\n\n￣￣￣￣￣￣￣￣￣￣￣￣\n〈 お問い合わせ 〉https://www.nijisanji.jp/contact\n〈 Special thanks 〉https://twitter.com/u_skeeep\n\n￣￣￣￣￣￣￣￣￣￣￣￣\n #叶 #にじさんじ #VTuber",
+      "thumbnail": "https://i.ytimg.com/vi/p9GndhEvFCw/hqdefault.jpg",
+      "scheduledAt": "2026-12-28T11:35:25Z",
+      "actualStartTime": "2026-12-28T11:35:25Z",
+      "actualEndTime": "2026-12-28T18:01:53Z",
+      "durationSeconds": 23188,
+      "game": null,
+      "url": "https://www.youtube.com/watch?v=p9GndhEvFCw"
+    },
     {
       "videoId": "yajY853Tl-s",
       "title": "＃13-2 パシフィック銀行だ～～～！！！ | #VCRSTORY【にじさんじ/叶】",
@@ -4549,8 +4561,8 @@
     "2026-12": [
       {
         "game": "未分類",
-        "seconds": 470900,
-        "hours": 130.81
+        "seconds": 494088,
+        "hours": 137.25
       },
       {
         "game": "VALORANT",
