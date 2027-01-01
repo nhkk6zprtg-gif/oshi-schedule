@@ -22,6 +22,106 @@
     },
     {
       "type": "goods",
+      "title": "【常設】ウィンターデート2024ボイス～Snowy Tales～ - キービジュアルセット",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw08b167cc/digital/dig-00055_KV_0.png",
+      "url": "https://shop.nijisanji.jp/dig-00055_KV.html",
+      "date": "",
+      "salesPeriod": "",
+      "salesType": "",
+      "deliveryDate": ""
+    },
+    {
+      "type": "goods",
+      "title": "【常設】ウィンターデート2024ボイス～Snowy Tales～ - Bグループ",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwf1446730/digital/dig-00055_B_0.png",
+      "url": "https://shop.nijisanji.jp/dig-00055_B.html",
+      "date": "",
+      "salesPeriod": "",
+      "salesType": "",
+      "deliveryDate": ""
+    },
+    {
+      "type": "goods",
+      "title": "白夜城 初回限定盤",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw3afc0b4f/physical/ACN-10096_Slot01＿byakuyajo_shokai_1100px_rgb_copyright.png",
+      "url": "https://shop.nijisanji.jp/ACN-10096.html",
+      "date": "2027年1月27日(水)12:00",
+      "salesPeriod": "2027年1月27日(水)12:00 ～ 2027年2月17日(水)23:59",
+      "salesType": "通常販売",
+      "deliveryDate": ""
+    },
+    {
+      "type": "goods",
+      "title": "白夜城 通常盤",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwbc324d68/physical/ACN-10098_Slot01＿byakuyajo_tsujo_1100px_rgb_copyright.png",
+      "url": "https://shop.nijisanji.jp/ACN-10098.html",
+      "date": "2027年1月27日(水)12:00",
+      "salesPeriod": "2027年1月27日(水)12:00 ～ 2027年2月17日(水)23:59",
+      "salesType": "通常販売",
+      "deliveryDate": ""
+    },
+    {
+      "type": "goods",
+      "title": "【にじピンバッジコレクション Vol.2】モチーフピンバッジ 葛葉",
+      "date": "",
+      "salesPeriod": "",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwa83ef960/physical/NPBC2_SSZS000072675_01.png",
+      "url": "https://shop.nijisanji.jp/SSZS-72675.html",
+      "salesType": "",
+      "deliveryDate": "2026年9月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【Another Style Goods vol.1】アクリルスタンド",
+      "date": "",
+      "salesPeriod": "",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw28ff94b1/physical/SSZS000072587_1.png",
+      "url": "https://shop.nijisanji.jp/SSZS-72587.html",
+      "salesType": "",
+      "deliveryDate": "2026年9月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【Another Style Goods vol.1】缶バッジ",
+      "date": "",
+      "salesPeriod": "",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwa01026e9/physical/SSZS000072627_1.png",
+      "url": "https://shop.nijisanji.jp/SSZS-72627.html",
+      "salesType": "",
+      "deliveryDate": "2026年9月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【Another Style Goods vol.1】ランダムチェキ風カード Aグループ",
+      "date": "",
+      "salesPeriod": "",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw594db30f/physical/new_SSZS000072667_1.png",
+      "url": "https://shop.nijisanji.jp/SSZS-72667.html",
+      "salesType": "",
+      "deliveryDate": "2026年9月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【にじさんじ 8th】ランダムメタルカード Aグループ",
+      "date": "",
+      "salesPeriod": "",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw03f8e16e/physical/SSZS000073599.png",
+      "url": "https://shop.nijisanji.jp/SSZS-73599.html",
+      "salesType": "",
+      "deliveryDate": "2026年9月中旬以降"
+    },
+    {
+      "type": "goods",
+      "title": "【にじさんじ 8th】メモリアルブック",
+      "date": "",
+      "salesPeriod": "",
+      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw1d622114/physical/SSZS000073603_1.png",
+      "url": "https://shop.nijisanji.jp/SSZS-73603.html",
+      "salesType": "",
+      "deliveryDate": "2026年9月中旬以降"
+    },
+    {
+      "type": "goods",
       "title": "【ChroNoiR 2nd Live】ペンライト",
       "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw64ec7b61/physical/SSZS000087135_01.png",
       "url": "https://shop.nijisanji.jp/SSZS-87135.html",
@@ -142,26 +242,6 @@
     },
     {
       "type": "goods",
-      "title": "【常設】ウィンターデート2024ボイス～Snowy Tales～ - キービジュアルセット",
-      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw08b167cc/digital/dig-00055_KV_0.png",
-      "url": "https://shop.nijisanji.jp/dig-00055_KV.html",
-      "date": "",
-      "salesPeriod": "",
-      "salesType": "",
-      "deliveryDate": ""
-    },
-    {
-      "type": "goods",
-      "title": "【常設】ウィンターデート2024ボイス～Snowy Tales～ - Bグループ",
-      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwf1446730/digital/dig-00055_B_0.png",
-      "url": "https://shop.nijisanji.jp/dig-00055_B.html",
-      "date": "",
-      "salesPeriod": "",
-      "salesType": "",
-      "deliveryDate": ""
-    },
-    {
-      "type": "goods",
       "title": "【オリジナルグッズ】Cellmates アクリルスタンド A",
       "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwc3d9c3a3/physical/SSZS000083763_01.png",
       "url": "https://shop.nijisanji.jp/SSZS-83763.html",
@@ -189,86 +269,6 @@
       "salesPeriod": "",
       "salesType": "受注販売",
       "deliveryDate": "2027年4月中旬以降"
-    },
-    {
-      "type": "goods",
-      "title": "ChroNoiRシングル「タイトル未定」初回限定盤",
-      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw9e8bb215/physical/now printing.jpg",
-      "url": "https://shop.nijisanji.jp/ACN-10096.html",
-      "date": "2027年1月27日(水)12:00",
-      "salesPeriod": "2027年1月27日(水)12:00 ～ 2027年2月17日(水)23:59",
-      "salesType": "通常販売",
-      "deliveryDate": ""
-    },
-    {
-      "type": "goods",
-      "title": "ChroNoiRシングル「タイトル未定」通常盤",
-      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw9e8bb215/physical/now printing.jpg",
-      "url": "https://shop.nijisanji.jp/ACN-10098.html",
-      "date": "2027年1月27日(水)12:00",
-      "salesPeriod": "2027年1月27日(水)12:00 ～ 2027年2月17日(水)23:59",
-      "salesType": "通常販売",
-      "deliveryDate": ""
-    },
-    {
-      "type": "goods",
-      "title": "【にじピンバッジコレクション Vol.2】モチーフピンバッジ 葛葉",
-      "date": "",
-      "salesPeriod": "",
-      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwa83ef960/physical/NPBC2_SSZS000072675_01.png",
-      "url": "https://shop.nijisanji.jp/SSZS-72675.html",
-      "salesType": "",
-      "deliveryDate": "2026年9月中旬以降"
-    },
-    {
-      "type": "goods",
-      "title": "【Another Style Goods vol.1】アクリルスタンド",
-      "date": "",
-      "salesPeriod": "",
-      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw28ff94b1/physical/SSZS000072587_1.png",
-      "url": "https://shop.nijisanji.jp/SSZS-72587.html",
-      "salesType": "",
-      "deliveryDate": "2026年9月中旬以降"
-    },
-    {
-      "type": "goods",
-      "title": "【Another Style Goods vol.1】缶バッジ",
-      "date": "",
-      "salesPeriod": "",
-      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dwa01026e9/physical/SSZS000072627_1.png",
-      "url": "https://shop.nijisanji.jp/SSZS-72627.html",
-      "salesType": "",
-      "deliveryDate": "2026年9月中旬以降"
-    },
-    {
-      "type": "goods",
-      "title": "【Another Style Goods vol.1】ランダムチェキ風カード Aグループ",
-      "date": "",
-      "salesPeriod": "",
-      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw594db30f/physical/new_SSZS000072667_1.png",
-      "url": "https://shop.nijisanji.jp/SSZS-72667.html",
-      "salesType": "",
-      "deliveryDate": "2026年9月中旬以降"
-    },
-    {
-      "type": "goods",
-      "title": "【にじさんじ 8th】ランダムメタルカード Aグループ",
-      "date": "",
-      "salesPeriod": "",
-      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw03f8e16e/physical/SSZS000073599.png",
-      "url": "https://shop.nijisanji.jp/SSZS-73599.html",
-      "salesType": "",
-      "deliveryDate": "2026年9月中旬以降"
-    },
-    {
-      "type": "goods",
-      "title": "【にじさんじ 8th】メモリアルブック",
-      "date": "",
-      "salesPeriod": "",
-      "imageUrl": "https://shop.nijisanji.jp/on/demandware.static/-/Sites-nijisanji-master-catalog/default/dw1d622114/physical/SSZS000073603_1.png",
-      "url": "https://shop.nijisanji.jp/SSZS-73603.html",
-      "salesType": "",
-      "deliveryDate": "2026年9月中旬以降"
     },
     {
       "type": "goods",
