@@ -4,7 +4,7 @@
     "title": "Kanae Channel",
     "url": "https://www.youtube.com/@kanae"
   },
-  "updatedAt": "2027-01-01T06:55:00.234228+00:00",
+  "updatedAt": "2027-01-01T17:24:50.828160+00:00",
   "streams": [
     {
       "videoId": "9WY3dRIZ76w",
@@ -20,6 +20,18 @@
     }
   ],
   "pastStreams": [
+    {
+      "videoId": "olrFuw9Znmg",
+      "title": "新年ですぞ！ガチャですぞ！ | グランブルーファンタジー【にじさんじ/叶】",
+      "description": "＿＿＿＿＿＿＿＿＿＿＿＿\n◆ 各種リンク\n￣￣￣￣￣￣￣￣￣￣￣￣\n〈 X / 旧Twitter 〉https://twitter.com/Kanae_2434\n〈 Twitch 〉https://www.twitch.tv/kanae_2434\n〈 TikTok 〉https://www.tiktok.com/@kanae_2434_official\n〈 Instagram 〉https://www.instagram.com/kanae_2434_official/\n〈 叶 Official Site 〉https://kanaechannel.com/\n〈 叶 Lantis web site 〉https://www.lantis.jp/artist/kanae/\n\n＿＿＿＿＿＿＿＿＿＿＿＿\n◆ 注意事項\n￣￣￣￣￣￣￣￣￣￣￣￣\n※不適切な表現・公序良俗に反する言葉の使用、伝書鳩行為は禁止します\n\n※ 未成年者の視聴者の方は、下記リンク先の注意事項も合わせてご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors\n\n\n￣￣￣￣￣￣￣￣￣￣￣￣\n〈 お問い合わせ 〉https://www.nijisanji.jp/contact\n〈 Special thanks 〉https://twitter.com/u_skeeep\n\n￣￣￣￣￣￣￣￣￣￣￣￣\n #叶 #にじさんじ #VTuber",
+      "thumbnail": "https://i.ytimg.com/vi/olrFuw9Znmg/hqdefault.jpg",
+      "scheduledAt": "2027-01-01T13:46:38Z",
+      "actualStartTime": "2027-01-01T13:46:38Z",
+      "actualEndTime": "2027-01-01T16:13:24Z",
+      "durationSeconds": 8806,
+      "game": null,
+      "url": "https://www.youtube.com/watch?v=olrFuw9Znmg"
+    },
     {
       "videoId": "OCXZSvHnVRA",
       "title": "あけましておめでとうございます！ | 雑談【にじさんじ/叶】",
@@ -4597,8 +4609,8 @@
     "2027-01": [
       {
         "game": "未分類",
-        "seconds": 5164,
-        "hours": 1.43
+        "seconds": 13970,
+        "hours": 3.88
       }
     ],
     "2026-12": [
